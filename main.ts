@@ -26,3 +26,5 @@ input.onLogoEvent(TouchButtonEvent.Touched, function () {
 basic.showString("welkom bij WC SYSTEEM!")
 basic.showString("Versie")
 basic.showNumber(1)
+basic.showString("Bedankt voor het gebruiken van vikie systems")
+basic.showIcon(IconNames.Heart)
